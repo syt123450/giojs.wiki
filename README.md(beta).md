@@ -145,7 +145,7 @@ Go to this [link](link)
 
 <!-- [START documentation] -->
 ## Documentation
-Explore the [API documentation]([api-url]) and the [website]([website-url]) to learn more 
+Explore the [API documentation](https://github.com/syt123450/Gio.js/blob/master/website/index.html) and the [website](https://github.com/syt123450/Gio.js/blob/master/website/index.html) to learn more 
 <!-- [END documentation] -->
 
 
@@ -158,7 +158,5 @@ Explore the [API documentation]([api-url]) and the [website]([website-url]) to l
 [dependencies-badge-url]: https://david-dm.org/mrdoob/three.js
 [devDependencies-badge]: https://img.shields.io/david/dev/mrdoob/three.js.svg
 [devDependencies-badge-url]: https://david-dm.org/mrdoob/three.js#info=devDependencies
-[website-url]: https://github.com/syt123450/Gio.js/blob/master/website/index.html
-[api-url]: https://github.com/syt123450/Gio.js/blob/master/website/index.html
 
 
