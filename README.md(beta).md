@@ -145,11 +145,7 @@ Go to this [link](link)
 
 <!-- [START documentation] -->
 ## Documentation
-Explore the [API documentation](![api-url]) and the [website](![website-url]) to learn more 
-### API
-
-### Website
-
+Explore the [API documentation]([api-url]) and the [website]([website-url]) to learn more 
 <!-- [END documentation] -->
 
 
