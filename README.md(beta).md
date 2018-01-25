@@ -139,13 +139,13 @@ npm install gio.js
 ```
 
 ### Live Examples
-Go to this [link](link)
+Explore [live examples](link) on jsfiddle.
 
 <!-- [END getstarted] -->
 
 <!-- [START documentation] -->
 ## Documentation
-Explore the [API documentation](https://github.com/syt123450/Gio.js/blob/master/website/index.html) and the [website](https://github.com/syt123450/Gio.js/blob/master/website/index.html) to learn more 
+Go to the [API documentation](https://github.com/syt123450/Gio.js/blob/master/website/index.html) or visit the [website](https://github.com/syt123450/Gio.js/blob/master/website/index.html) to learn more.
 <!-- [END documentation] -->
 
 
