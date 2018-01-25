@@ -54,88 +54,50 @@ npm install gio.js
 ```
 
 ### Usage
+
+To use a Gio in your own web page, include the "gio.min.js" and "three.min.js" in your html, and prepare a div to "draw" IO globe:
+
 ```html
-<!DOCTYPE html>
-<html lang="en">
+
+<!DOCTYPE HTML>
+<html>
 <head>
-    <meta charset="UTF-8">
-    <title>Hello World (Simplest Usage) / Gio.js</title>
 
-    <!-- JQuery is not necessary, it is used for AJAX in this demo -->
+  <!-- must include three.min.js library-->
+  <script src="three.min.js"></script>
 
-    <script src="js/jquery.min.js"></script>
-
-    <!-- must include Three.js library before Gio.js-->
-
-    <script src="js/three.min.js"></script>
-
-    <!-- must include the Gio.js library-->
-
-    <script src="../build/Gio.js"></script>
-
-    <link rel="stylesheet" href="css/common.css">
-
-    <style>
-
-        #globalArea {
-
-            height: 100%;
-            width: 100%;
-            margin: 0;
-            padding: 0;
-
-        }
-
-    </style>
+  <!-- must include Gio.min.js library-->
+  <script src="Gio.min.js"></script>
 
 </head>
 <body>
 
-<header>A demo showing the simplest usage of Gio.js</header>
+  <!-- container to draw IO globe-->
+  <div id="globalArea"></div>
 
-<div id="globalArea"></div>
+</body>
+</html>
 
-<div class="view_source">
-    <a href="https://github.com/syt123450/Gio.js/blob/master/examples/00_hello_world(simplest).html">View Source</a>
-</div>
+```
+A 3D IO globe can be created through:
+
+```html
 
 <script>
 
     // get the container to hold the IO globe
-
     var container = document.getElementById( "globalArea" );
 
     // create controller for the IO globe, input the container as the parameter
-
     var controller = new GIO.Controller( container );
 
-    // ask a file for the JSON data, using AJAX to load the data
+    // use addData() API to add the the data to the controller
+    controller.addData( data );
 
-    $.ajax( {
-
-        url: "data/countryData.json",
-        type: "GET",
-        contentType: "application/json; charset=utf-8",
-        async: true,
-        dataType: "json",
-        success: function ( inputData ) {
-
-            // if received the data, use addData() API to add the the data to the controller
-
-            controller.addData( inputData );
-
-            // call the init() API to show the IO globe in the browser
-
-            controller.init();
-
-        }
-
-    } );
+    // call the init() API to show the IO globe in the browser
+    controller.init();
 
 </script>
-
-</body>
-</html>
 ```
 See [this](jsfiddle-link) in jsffiddle.
 
