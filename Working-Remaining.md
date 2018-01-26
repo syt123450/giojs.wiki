@@ -36,3 +36,8 @@
 * how to register to yarn
 * how to register to bower
 * CDN (if we want to provide this feature)
+
+## License
+
+* can we use apache2 like this? 
+* can we get MIT license and apache2 together?
