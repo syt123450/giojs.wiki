@@ -17,6 +17,7 @@
 * More processors to show data in different ways
 * More pre-defined styles
 * More representative data for examples
+* 球边缘呈锯齿问题
 
 ## Document
 
