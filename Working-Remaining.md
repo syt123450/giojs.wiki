@@ -11,9 +11,9 @@
 
 ## Gio 
 
-* Click Bug --- Solved
-* Mouse Wheel Feature improve --- Solved
-* ProcessorManager to manage the creation of the processors --- Solved
+* Click Bug --- Solved (^_^)
+* Mouse Wheel Feature improve --- Solved (-_-)
+* ProcessorManager to manage the creation of the processors --- Solved (o_o)
 * More processors to show data in different ways
 * More pre-defined styles
 * More representative data for examples
