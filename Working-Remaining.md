@@ -1,0 +1,33 @@
+## Website
+
+* Index Page
+* Document Page
+* Playground Page
+* About Us Page
+* Design Appearance
+* Change code based on design
+* how to use jsfiddle
+* move examples to jsfiddle
+
+## Gio 
+
+* Click Bug
+* Mouse Wheel Feature improve
+
+## Document
+
+* Read Me
+* API document (User_Guide.md)
+* Developer document (How to contribute to repository)
+
+## Test
+
+* How to do unit without rollup compile
+* Do unit test for class in src folder
+
+## Download
+
+* how to register to npm
+* how to register to yarn
+* how to register to bower
+* CDN (if we want to provide this feature)
