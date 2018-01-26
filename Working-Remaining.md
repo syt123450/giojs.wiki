@@ -42,3 +42,7 @@
 
 * can we use apache2 like this? 
 * can we get MIT license and apache2 together?
+
+## Developer
+
+* How to review a branch merge
