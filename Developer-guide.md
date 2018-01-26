@@ -1,6 +1,6 @@
 (This only contains simplest, copy from https://markvis.js.org/#/?id=motivation, we may add more to this page)
 
-##Contributing
+## Contributing
 
 * Fork it!
 * Create your feature branch: git checkout -b my-new-feature
