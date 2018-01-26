@@ -13,6 +13,10 @@
 
 * Click Bug
 * Mouse Wheel Feature improve
+* ProcessorManager to manage the creation of the processors
+* More processors to show data in different ways
+* More pre-defined styles
+* More representative data for examples
 
 ## Document
 
