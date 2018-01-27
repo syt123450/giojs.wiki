@@ -6,7 +6,7 @@
 * About Us Page
 * Design Appearance
 * Change code based on design
-* how to use jsfiddle
+* how to use jsfiddle --- Solved (*_*)
 * move examples to jsfiddle
 
 ## Gio 
