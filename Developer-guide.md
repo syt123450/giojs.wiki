@@ -7,7 +7,15 @@ We are excited that you find Gio.js helpful and want to contribute.
 - [Pull Request Guidelines](#pull-request-guidelines)
 
 ## Project Structure
-
+Node.js (version) is required.
+Fork the repo and clone your Github repo to local machine.
+```shell
+git clone git@github.com:xxxxxxxxx/Gio.js.git
+```
+Install dev tools/libs
+```Shell
+npm install # yarn support is not here yet
+```
 ## Development Setup
 
 ## Pull Request Guidelines
