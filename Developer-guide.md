@@ -1,29 +1,65 @@
-(This only contains simplest, copy from https://markvis.js.org/#/?id=motivation, we may add more to this page)
+We are excited that you would like to contribute to open source projects like we do. 
 
-We are excited that you find Gio.js helpful and want to contribute. 
-
-- [Project Structure](#project-structure)
 - [Development Setup](#development-setup)
+- [Project Structure](#project-structure)
 - [Pull Request Guidelines](#pull-request-guidelines)
 
-## Project Structure
+## Development Setup
 Node.js (version) is required.
-Fork the repo and clone your Github repo to local machine.
+
+- `Fork` the repo.
+
+- Clone your own Github repo to your local machine.
 ```shell
 git clone git@github.com:xxxxxxxxx/Gio.js.git
 ```
-Install dev tools/libs
+- Install dev tools/libs
 ```Shell
 npm install # yarn support is not here yet
 ```
-## Development Setup
+
+## Project Structure
+- **`assets`**: 
+
+Static resource and production dependencies (stat.min.js & three.min.js)
+
+- **`build`**: 
+
+Contains files for distribution. This folder will only be updated if there is a new release. Latest development is reflected in branches.
+
+- **`examples`**: 
+
+Carefully selected examples to illustrate major functionalities of the API.
+
+- **`src`**: 
+
+Source code.
+
+- **`test`**:
+
+Unit tests.
+ 
+- **`website`**: 
+
+Source code for the official website of Gio.js. 
 
 ## Pull Request Guidelines
-- To report a issue or fix a bug
-- To add a new feature
-
-* Fork it!
-* Create your feature branch: git checkout -b my-new-feature
-* Commit your changes: git commit -am 'Add some feature'
-* Push to the branch: git push origin my-new-feature
-* Submit a pull request :D 
+- Refactor/Optimization/Bug fix
+  - Add `(fix #xxxx[,#xxx])` (#xxxx is the issue id) in your PR title for a better release log, e.g. `update entities encoding/decoding (fix #3899)`.
+  - Provide detailed description in the PR.
+  - Add relevant tests
+  - Run tests. Make sure newly added code does not break existing functionalities
+  ```shell
+  npm test
+  ```
+- New feature
+  - "Provide convincing reason to add this feature. Ideally you should open a suggestion issue first and have it greenlighted before working on it."
+  - Create a new branch
+  ```shell
+  git checkout -b my-new-feature
+  git commit -am 'Description for new feature'
+  git push origin my-new-feature
+  ```
+  - Add test cases
+  - Don't forget to submit a pull request :P
+(This only contains simplest, copy from https://markvis.js.org/#/?id=motivation, we may add more to this page)
