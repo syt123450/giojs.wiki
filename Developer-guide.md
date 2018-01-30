@@ -1,4 +1,4 @@
-We are excited that you would like to contribute to open source projects like we do. 
+We are excited that you would like to contribute to open source projects like we do!
 
 - [Development Setup](#development-setup)
 - [Project Structure](#project-structure)
