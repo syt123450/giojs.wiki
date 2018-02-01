@@ -28,8 +28,9 @@
 
 ## Test
 
-* How to do unit without rollup compile
+* How to do unit without rollup compile -- Solved (*_*)
 * Do unit test for class in src folder
+* Test cross browser ability
 
 ## Download
 
