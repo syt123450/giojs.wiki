@@ -1,16 +1,4 @@
-# GIO document:
-
----
-
-[TOC]
-
----
-
-##Getting Start
-
-In this chapter, we will introduce the system requirement of the Gio, how to install the Gio in different ways, a quick start to draw your first Gio globe, and explanation of the last document together with how to use it.
-
-You can go to the section of this chapter from the content below:
+In this chapter, we will introduce the system requirement of Gio.js, how to install the Gio in different ways, a quick start to draw your first Gio globe, and explanation of the last document together with how to use it.
 
 - [System Requirement](#system-requirement)
 - [Install](#install)
@@ -21,7 +9,7 @@ You can go to the section of this chapter from the content below:
 
 ### System Requirement
 
-The Gio is based on Three.js and native browser technologies, does not require othre plugins. So you needs to install Three.js and Gio.js to create your own Gio globe.
+The Gio is based on Three.js and native browser technologies, does not require other plugins. So you only need to install Three.js and Gio.js to create your own Gio globe.
 
 We test our software on three.js and many browser, we can ensure that our software can run well on the version below
 
