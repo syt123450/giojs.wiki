@@ -1,24 +1,20 @@
 In this chapter, we will introduce the system requirement of Gio.js, how to install the Gio in different ways, a quick start to draw your first Gio globe, and explanation of the last document together with how to use it.
 
-- [System Requirement](#system-requirement)
-- [Install](#install)
-- [Your First Gio Globe](#your-first-gio-globe)
+- [System Requirements](#system-requirement)
+- [Installation](#installation)
+- [Gio.js Hello World](#giojs-hello-world)
 - [Explain Last Document](#explain-last-document)
 
 ---
 
 ### System Requirement
 
-The Gio is based on Three.js and native browser technologies, does not require other plugins. So you only need to install Three.js and Gio.js to create your own Gio globe.
+Gio.js is solely based on Three.js and does not require other libraries. It has been tested with Three.js V1.1.1 on the following browsers.
 
-We test our software on three.js and many browser, we can ensure that our software can run well on the version below
-
-Threejs version: v1.1.1
-
-| Brand	Versions |  versions supported |
-|:---:|:---|
+| Browser |  Version Supported |
+|:---|:---|
 |Internet Explorer | 1.0+  |
-| Firefox  | 1.0+  |
+|Firefox  | 1.0+  |
 |  Chrome |  1.0+ |
 |  Safari | 1.0+  |
 |  Opera | 1.0+  |
@@ -29,66 +25,64 @@ Threejs version: v1.1.1
 
 ------
 
-### Install
+### Installation
 
 you can directly download the javascript file or download from npm, yarn, or bower. You must install three.js in the meantime
 
-1 directly download the files
+- **Option 1**: <script> tag
 
-include the javascript files in the &lt;head&gt; section of your web page as shown below
+Include the library and dependencyin the &lt;head&gt; section of your web page as shown below
+```html
+<script src="three.min.js"></script>
+<script src="gio.min.js"></script>
+```
+- **Option 2**: NPM 
 
-    <script src="three.min.js"></script>
-    <script src="gio.min.js"></script>
-
-2 install from Npm 
-
-start by install Gio as a node module and save it as a dependency in your package.json
-
-    npm install gio --save
-
-load Gio with require
-
-var Gio = require('gio')
-
-// Load module after Gio is loaded
-require('gio/module/exporting')(Gio)
-
-? 这块怎么写？
-
-reference link:
+Install Gio.js and save the dependency to package.json
+```shell
+npm install gio --save
+```
+Import Gio.js module
+```javascript
+// Will Three.js be automatically installed????????
+var Gio = require('gio');
+```
 https://www.highcharts.com/docs/getting-started/install-from-npm
 
-3 install from yarn
-
-
-reference link:
+- **Option 3**: Bower 
+```html
+<script src="gio.min.js"></script>
+```
+```javascript
+<script>
+    // Create the controller
+    Gio.controller();
+</script>
+```
 https://www.highcharts.com/docs/getting-started/install-from-bower
 
-4 install from bower
-
-5 Get Started
-
-Now you are ready to use Gio, see your first Gio Globe to get started.
-
+- **Option 4**: Yarn 
+**TODO**
+Now you are ready to write you first Gio.js Hello World webpage.
 
 ---
 
-###Your first Gio Globe
+### Gio.js Hello World
 
 With Threejs and Giojs included in your webpage, you are ready to create your first Gio Globe. We will start off by creating a globe in basic style.
 
-1 add a div in your webpage. Give in an id and set a specific width and height which will be the width and height of the Globe Scene
+1. Create a `<div>` where the globe will be rendered.
+```html
+<div id="globeArea" style="width: 200px; height: 200px"></div>
+```        
+2. Add the following code snippet to the body of you html page.
 
-        <div id="globeArea" style="width: 200px; height: 200px"></div>
-        
-2 A Gio Globe is initialized by adding the Javascript tag, "&lt;script&gt;&lt;/script&gt;", anywhere in a webpage, containing the folling code, the div in the "1" part is reference it this area.
-    
-
-
+```javascript
+<script>
          $(function () { 
             
                 // get the container to hold the IO globe
-                var container = document.getElementById( "globalArea" );
+                var container = document.getElementById( "globalArea" ); // <div> from section 1 above
             
                 // create controller for the IO globe, input the container as the parameter
                 var controller = new GIO.Controller( container );
@@ -98,13 +92,14 @@ With Threejs and Giojs included in your webpage, you are ready to create your fi
             
                 // call the init() API to show the IO globe in the browser
                 controller.init();
-            }
-
+            })
+</script>
+```
 
 The code above uses the JQuery way to launching code on document ready, but this can be replace by other onready handlers
 
 
-3  Now you will see this 3D globe on your webpage
+3.  If everything goes well, now you should be able to see the 3D globe on your webpage like [this](link-to-jsfiddle)
 
 
 ---
