@@ -79,20 +79,19 @@ With Threejs and Giojs included in your webpage, you are ready to create your fi
 
 ```javascript
 <script>
-         $(function () { 
+    $(function () { 
+        // Get the container to hold the IO globe
+        var container = document.getElementById( "globalArea" );
             
-                // get the container to hold the IO globe
-                var container = document.getElementById( "globalArea" ); // <div> from section 1 above
+        // Create Gio.controller
+        var controller = new GIO.Controller( container );
             
-                // create controller for the IO globe, input the container as the parameter
-                var controller = new GIO.Controller( container );
+        // Add data
+        controller.addData( data );
             
-                // use addData() API to add the the data to the controller
-                controller.addData( data );
-            
-                // call the init() API to show the IO globe in the browser
-                controller.init();
-            })
+        // Initialize and render the globe
+        controller.init();
+    })
 </script>
 ```
 
