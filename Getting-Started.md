@@ -98,7 +98,7 @@ With Threejs and Giojs included in your webpage, you are ready to create your fi
 The code above uses the JQuery way to launching code on document ready, but this can be replace by other onready handlers
 
 
-3. Now you should be able to see the 3D globe on your webpage like [this](link-to-jsfiddle)
+3. Now you should be able to see the 3D globe on your webpage like [this](https://jsfiddle.net/0054mLpb/)
 
 
 ---
