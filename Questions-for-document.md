@@ -13,3 +13,9 @@ https://github.com/syt123450/Gio.js/wiki/Basic-Elements
 
 
 理论上是可以的，不过需要改webgl，个人思路是给webgl中低于某个值得区域传入一个新的颜色，感觉可以之后再研究一下
+
+3. Api Rename
+- controller.configure() => controller.setConfig()
+- 
+
+4. next
