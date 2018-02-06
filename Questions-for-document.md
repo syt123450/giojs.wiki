@@ -17,6 +17,6 @@ https://github.com/syt123450/Gio.js/wiki/Basic-Elements
 3. Api Rename
 - controller.configure() => controller.setConfig()
 - setSelectedColor => setColorOfSelectedCountry()
-- 
+- disableUnmentioned() => setUnmentionedUnclickable()
 
 4. next
