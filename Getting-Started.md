@@ -45,6 +45,7 @@ npm install gio --save
 Import Gio.js module
 ```javascript
 // Will Three.js be automatically installed????????
+// NO, if we don't keep Three.js within the npm management
 var Gio = require('gio');
 ```
 https://www.highcharts.com/docs/getting-started/install-from-npm
