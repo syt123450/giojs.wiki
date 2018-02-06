@@ -148,15 +148,32 @@ The surface including [Country](#country) and [Ocean](#ocean) and its default is
 
 ![country-image](http://via.placeholder.com/350x150)
 
-Each Country has is corresponding to a specific code in xxxx (filename). Depending on data available and user activity, a Country can be in the following states:
+Each Country has is corresponding to a specific code in [CountryData.js](https://github.com/syt123450/Gio.js/blob/master/src/countryInfo/CountryData.js). Depending on data available and user activity, a Country can be in the following states:
 
 - `Selected`
 
-    When user clicks on a country, it will become selected and be highlighted.
+    When user clicks on a country, it will become selected and be highlighted. The color of selected country can be set through [configure()](#configure-api) as follow:
+    
+    ```javascript
+    controller.configure(
+        color: {
+            selected: 0xff0000
+        }
+    );
+    ```
+    Or it can be changed dynamically with [setSelectedColor]()
 
 - `Related`
 
-    Those countries connected to the selected country through 'in line' or 'out line' are called related countries.
+    Those countries connected to the selected country through 'in line' or 'out line' are called related countries. The brightness of related country can be set through [configure()](#configure-api) as follow:
+    ```javascript
+    controller.configure(
+        brightness: {
+            related: 0.8
+        }
+    );
+    ```
+    Or it can be changed dynamically through [adjustRelatedBrightness]().
 
 - `Menationed`
     
@@ -168,7 +185,7 @@ Each Country has is corresponding to a specific code in xxxx (filename). Dependi
 
 - `Unclickable`
 
-    When a country is set to unclickable, it will be not highlighted when clicked and it will be cause the globe to rotate. (Normally after a country has been clicked, the globe will turn and let the clicked country facing the user.) [disableUnmentioned(false)](#disableunmentioned)???????
+    When a country is set to unclickable, it will be not highlighted when clicked and it will not cause the globe to rotate. (Normally when a country is clicked, the globe will turn and let the clicked country facing the you.) [disableUnmentioned(false)](#disableunmentioned)???????
 
 
 ---
