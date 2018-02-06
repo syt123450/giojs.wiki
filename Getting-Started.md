@@ -104,6 +104,6 @@ The code above uses the JQuery way to launching code on document ready, but this
 ---
 
 ### Explain Last Document
-
+What is this section for??????
 
 ---
