@@ -1,17 +1,39 @@
 ---
 
-## Basic Concept
+## Basic Concepts
 
-To get to understand what the Gio globe is and how to design your own Gio globe, it is important to understand the various parts or concepts of a Gio globe, below is an image and a description of the main concepts for a Gio globe.
+To understand how Gio.js works it is important to understand the basic concepts used in a globe. Below is an image describing the basic concepts in a globe.
+
+![basic-concepts](https://www.highcharts.com/images/docs/understanding_highcharts.png)
+    an example from highcharts
+
 - [Surface](#surface)
-- [Country](#country)
+
+    Is the whole surface of the globe.
+
 - [Line](#line)
-- [Ocean](#ocean)
+
+    Is the curve that connects two countries which related by some data. 
+
 - [Background](#background)
+
+    Is the background which behind the globe.
+
 - [Halo](#halo)
+
+    Is circle of light around the globe.
+
+- [Country](#country)
+
+    Is the area on the surface which represent one specific country.
+
+- [Ocean](#ocean)
+
+    Is the area on the surface which represent ocean of the earth.
+
 - [Stats](#stats)
 
-// insert image here
+    Is the small window that monitors the performance of Three.js.
 
 ---
 
@@ -19,7 +41,7 @@ To get to understand what the Gio globe is and how to design your own Gio globe,
 
 ![surface-mage](http://via.placeholder.com/350x150)
 
-The surface including [country](#country) and [ocean](#ocean) and its default is `0xffffff`. The color of the surface can be configure using [configure()](#configure-api) before `init()` is called or it can be modified dynamically using [setSurfaceColor()](#setSurfaceColor).
+The surface including [Country](#country) and [Ocean](#ocean) and its default is `0xffffff`. The color of the surface can be configure using [configure()](#configure-api) before `init()` is called or it can be modified dynamically using [setSurfaceColor()](#setSurfaceColor).
 
 
 ---
