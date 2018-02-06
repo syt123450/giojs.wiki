@@ -16,6 +16,7 @@ https://github.com/syt123450/Gio.js/wiki/Basic-Elements
 
 3. Api Rename
 - controller.configure() => controller.setConfig()
+- setSelectedColor => setColorOfSelectedCountry()
 - 
 
 4. next
