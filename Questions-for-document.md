@@ -21,6 +21,8 @@ https://github.com/syt123450/Gio.js/wiki/Basic-Elements
 
 4. Will Three.js automatically installed with 'npm install gio.js'?
 
-5. ligtenMentioned(true) 单词拼写有问题
+5. ligtenMentioned(true) -> makeMentionedBrighter()
 
 6. 默认的mentioned country亮度是和unmentioned一样吗？
+
+7. disableUnmentioned(false) -> enableUnmentioned()
