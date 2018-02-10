@@ -19,4 +19,4 @@ https://github.com/syt123450/Gio.js/wiki/Basic-Elements
 - setSelectedColor => setColorOfSelectedCountry()
 - disableUnmentioned() => setUnmentionedUnclickable()
 
-4. next
+4. Will Three.js automatically installed with 'npm install gio.js'?
