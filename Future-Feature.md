@@ -6,3 +6,4 @@
 * change ocean color different with surface color like selected color
 * develop react version
 * how to wheel out from gio area
+* CDN
