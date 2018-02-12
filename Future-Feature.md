@@ -7,3 +7,4 @@
 * develop react version
 * how to wheel out from gio area
 * CDN
+* add cross browser support
