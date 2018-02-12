@@ -8,3 +8,5 @@
 * how to wheel out from gio area
 * CDN
 * add cross browser support
+* click country not support in safari when click have offset
+* wheel not support in firefox
