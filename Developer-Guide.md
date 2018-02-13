@@ -16,9 +16,9 @@ git clone https://github.com/<your-github-id>/Gio.js.git
 3. Install dev tools/libs
 - Option 1: npm
 ```Shell
-npm install
+npm install 
 ```
-- Option 1: yarn
+- Option 2: yarn
 ```Shell
 yarn add
 ```
