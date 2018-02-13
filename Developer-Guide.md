@@ -11,7 +11,7 @@ Dont's:
 
 Do's:
 1. Checkout a new branch from a relevant branch for development.
-2. 
+2. Run `npm test` and make sure all tests pass before submitting a PR.
 
 If you are going to:
 - Refactor/Optimization/Bug fix
