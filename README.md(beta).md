@@ -125,11 +125,11 @@ Go to the [API documentation](https://github.com/syt123450/Gio.js/blob/master/we
 
 
 [screenshot-url]: http://via.placeholder.com/400x300
-[npm-badge]: https://img.shields.io/npm/v/three.svg
+[npm-badge]: https://img.shields.io/badge/npm-v0.0.5-orange.svg
 [npm-badge-url]: https://www.npmjs.com/package/giojs
-[license-badge]: https://img.shields.io/npm/l/three.svg
-[license-badge-url]: https://img.shields.io/badge/license-MIT-brightgreen.svg
-[dependencies-badge]: https://img.shields.io/david/mrdoob/three.js.svg
-[dependencies-badge-url]: https://img.shields.io/badge/dependencies-Three.js-brightgreen.svg
+[license-badge]: https://img.shields.io/badge/license-MIT-brightgreen.svg
+[license-badge-url]: https://github.com/syt123450/Gio.js/blob/master/LICENSE
+[dependencies-badge]: https://img.shields.io/badge/dependencies-Three.js-brightgreen.svg
+[dependencies-badge-url]:https://img.shields.io/badge/dependencies-Three.js-brightgreen.svg
 
 
