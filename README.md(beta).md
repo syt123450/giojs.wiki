@@ -1,37 +1,3 @@
-    .
-    ├── Title + Logo
-    |
-    ├── Tags  
-    |    ├── chat (??)
-    |    ├── npm (version#)      
-    |    ├── license (MIT)
-    |    ├── downloads (#)
-    |    ├── build (xx%)
-    |    └── coverage (xx%)
-    |
-    ├── Screenshot (??)
-    |  
-    ├── Getting started
-    |    ├── Installation (for browser, npm, bower)
-    |    ├── Usage (One example with HTML code)
-    |    └── Example (Link to live examples in jsfiddle)
-    |    
-    └── Documentation
-         ├── API(link to docs folder in the github repo)
-         ├── Website (link to website)
-         └── other documents
-
-- introduction: ()
-- update badge: 
-- update getting started
-- documentation
-1. website (one line or two line introduction): vue.js
-2. github document: getting start.md, basic concepts.md, api.md, developer guide.md
-3. source code: example, src, test
-- for developer: intro + link to developer guide
-- contributor: thanks + link to github contributor page (link)
-
-
 # Gio.js
 **Gio.js** is an open source library for data visualization library based on a 3D globe. This library is inspired by [original project](). What makes Gio.js different is that it is fully customizable and developer friendly.
 
@@ -51,26 +17,33 @@ Screenshot goes here:
 ## Getting Started
 
 ### Installation
-Direct <script> include:
+- Option 1: \<script\> tag
+
+Include Three.js dependency:
 ```html
-<script src="js/Gio.min.js"></script>
+<script src="three.min.js"></script>
 ```
-or 
+Include local Gio.js library
+```html
+<script src="gio.min.js"></script>
+```
+or through CDN
 ```html
 <script src="https://gio-js-cdn-link"></script>
 ```
-NPM:
+- Option 2: npm
 ```bash
-# name of the package yet to be finalized
-npm install gio.js
+npm install giojs --save
 ```
-
+- Option 3: yarn
+```bash
+yarn add giojs
+```
 ### Usage
 
-To use a Gio in your own web page, include the "gio.min.js" and "three.min.js" in your html, and prepare a div to "draw" IO globe:
+After including "three.min.js" and "gio.min.hs" in your html, create a `div` to render the 3D Gio globe:
 
 ```html
-
 <!DOCTYPE HTML>
 <html>
 <head>
@@ -79,19 +52,19 @@ To use a Gio in your own web page, include the "gio.min.js" and "three.min.js" i
   <script src="three.min.js"></script>
 
   <!-- must include Gio.min.js library-->
-  <script src="Gio.min.js"></script>
+  <script src="gio.min.js"></script>
 
 </head>
 <body>
 
-  <!-- container to draw IO globe-->
+  <!-- container to draw 3D Gio globe-->
   <div id="globalArea"></div>
 
 </body>
 </html>
 
 ```
-A 3D IO globe can be created through:
+Initialization and creation:
 
 ```html
 
@@ -111,16 +84,17 @@ A 3D IO globe can be created through:
 
 </script>
 ```
-See [this](jsfiddle-link) in jsffiddle.
-
-### Live Examples
-Explore [live examples](link) on jsfiddle.
+If everything goes well, you should see [this](jsfiddle-link).
 
 <!-- [END getstarted] -->
 
 <!-- [START documentation] -->
 ## Documentation
-Go to the [API documentation](https://github.com/syt123450/Gio.js/blob/master/website/index.html) or visit the [website](https://github.com/syt123450/Gio.js/blob/master/website/index.html) to learn more.
+- For quick start, see [Getting Started]()
+- To learn more about the [Basic Elements]()
+- To see the full API document in Markdown format, see [APIs]()
+- To contribute to Gio.js's code base, read [Developer Guide]()
+- See Gio's [offical website](www.giojs.org) for everything above and plus lots of live examples
 <!-- [END documentation] -->
 
 
@@ -130,6 +104,4 @@ Go to the [API documentation](https://github.com/syt123450/Gio.js/blob/master/we
 [license-badge]: https://img.shields.io/badge/license-MIT-brightgreen.svg
 [license-badge-url]: https://github.com/syt123450/Gio.js/blob/master/LICENSE
 [dependencies-badge]: https://img.shields.io/badge/dependencies-Three.js-brightgreen.svg
-[dependencies-badge-url]:https://img.shields.io/badge/dependencies-Three.js-brightgreen.svg
-
-
+[dependencies-badge-url]: https://github.com/mrdoob/three.js/
