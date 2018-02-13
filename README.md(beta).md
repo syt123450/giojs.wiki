@@ -64,7 +64,7 @@ After including "three.min.js" and "gio.min.hs" in your html, create a `div` to 
 </html>
 
 ```
-Initialization and creation:
+To initialize and render the 3D Gio globe:
 
 ```html
 
