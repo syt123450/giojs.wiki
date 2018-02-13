@@ -39,7 +39,6 @@
 [![Latest NPM release][npm-badge]][npm-badge-url]
 [![License][license-badge]][license-badge-url]
 [![Dependencies][dependencies-badge]][dependencies-badge-url]
-[![Dev Dependencies][devDependencies-badge]][devDependencies-badge-url]
 <!-- [END badges] -->
 
 <!-- [START screenshot] -->
@@ -129,10 +128,8 @@ Go to the [API documentation](https://github.com/syt123450/Gio.js/blob/master/we
 [npm-badge]: https://img.shields.io/npm/v/three.svg
 [npm-badge-url]: https://www.npmjs.com/package/giojs
 [license-badge]: https://img.shields.io/npm/l/three.svg
-[license-badge-url]: ./LICENSE
+[license-badge-url]: https://img.shields.io/badge/license-MIT-brightgreen.svg
 [dependencies-badge]: https://img.shields.io/david/mrdoob/three.js.svg
-[dependencies-badge-url]: https://david-dm.org/mrdoob/three.js
-[devDependencies-badge]: https://img.shields.io/david/dev/mrdoob/three.js.svg
-[devDependencies-badge-url]: https://david-dm.org/mrdoob/three.js#info=devDependencies
+[dependencies-badge-url]: https://img.shields.io/badge/dependencies-Three.js-brightgreen.svg
 
 
