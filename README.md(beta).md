@@ -33,6 +33,8 @@
 
 
 # Gio.js
+**Gio.js** is an open source library for data visualization library based on a 3D globe. This library is inspired by [original project](). What makes Gio.js different is that it is fully customizable and developer friendly.
+
 <!-- [START badges] -->
 [![Latest NPM release][npm-badge]][npm-badge-url]
 [![License][license-badge]][license-badge-url]
@@ -125,7 +127,7 @@ Go to the [API documentation](https://github.com/syt123450/Gio.js/blob/master/we
 
 [screenshot-url]: http://via.placeholder.com/400x300
 [npm-badge]: https://img.shields.io/npm/v/three.svg
-[npm-badge-url]: https://www.npmjs.com/package/three
+[npm-badge-url]: https://www.npmjs.com/package/giojs
 [license-badge]: https://img.shields.io/npm/l/three.svg
 [license-badge-url]: ./LICENSE
 [dependencies-badge]: https://img.shields.io/david/mrdoob/three.js.svg
