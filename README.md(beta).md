@@ -21,6 +21,17 @@
          ├── Website (link to website)
          └── other documents
 
+- introduction: ()
+- update badge: 
+- update getting started
+- documentation
+1. website (one line or two line introduction): vue.js
+2. github document: getting start.md, basic concepts.md, api.md, developer guide.md
+3. source code: example, src, test
+- for developer: intro + link to developer guide
+- contributor: thanks + link to github contributor page (link)
+
+
 # Gio.js
 <!-- [START badges] -->
 [![Latest NPM release][npm-badge]][npm-badge-url]
