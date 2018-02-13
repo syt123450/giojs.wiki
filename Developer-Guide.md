@@ -7,15 +7,20 @@ We are excited that you would like to contribute to open source projects like we
 ## Development Setup
 Node.js (version) is required.
 
-- `Fork` the repo.
+1. `Fork` the repo.
 
-- Clone your own Github repo to your local machine.
+2. Clone your copy of Gio.js repo to your local machine.
 ```shell
-git clone git@github.com:xxxxxxxxx/Gio.js.git
+git clone https://github.com/<your-github-id>/Gio.js.git
 ```
-- Install dev tools/libs
+3. Install dev tools/libs
+- Option 1: npm
 ```Shell
-npm install # yarn support is not here yet
+npm install
+```
+- Option 1: yarn
+```Shell
+yarn add
 ```
 
 ## Project Structure
