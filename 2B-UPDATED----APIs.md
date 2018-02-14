@@ -3,4 +3,13 @@
 ```javascript
     var globe = new Gio.controller(container, configure) 
 ```
-3.
+3. delete
+The configure parameter is like: 
+```javascript
+    var configure = {
+        color: {
+            surface: 0xFF0000
+        }
+    }
+```
+4. 
