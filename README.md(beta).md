@@ -4,11 +4,13 @@
 
 <p align="center">
   <a href=""><img src="https://img.shields.io/badge/npm-v0.0.5-orange.svg" alt="npm badge"></a>
-  <a href=""><img src="https://img.shields.io/badge/license-MIT-brightgreen.svg" alt="license badge"></a>
+  <a href=""><img src="https://img.shields.io/badge/license-Apache--2.0-green.svg" alt="license badge"></a>
   <a href=""><img src="https://img.shields.io/badge/dependencies-Three.js-brightgreen.svg" alt="dependencies badge"></a>
+  <a href=""><img src="https://travis-ci.org/syt123450/Gio.js.svg?branch=master" alt="build"></a>
+  <a href=""><img src="https://coveralls.io/repos/github/syt123450/Gio.js/badge.svg?branch=master" alt="coverage"></a>
 </p>
 
-**Gio.js** is an open source library for data visualization library based on a 3D globe. This library is inspired by the [Arms Trade Visualization](http://armsglobe.chromeexperiments.com/) project developed Michael Chang and presented during Google Ideas INFO 2012. What makes Gio.js different is that it is fully customizable for user and friendly to future developers.
+**Gio.js** is an open source library for data visualization library based on a 3D globe. This library is inspired by the [Arms Trade Visualization](http://armsglobe.chromeexperiments.com/) project developed Michael Chang and presented during Google Ideas INFO 2012. What makes Gio.js different is that it is fully customizable for users and friendly to future developers.
 
 
 
