@@ -15,9 +15,9 @@
 
 
 <!-- [START screenshot] -->
-Screenshot goes here:
-
-![screenshot-url]
+<p align="center">
+  <a href=""><img src="http://via.placeholder.com/400x300"/></a>
+</p>
 <!-- [END screenshot] -->
 
 <!-- [START getstarted] -->
