@@ -7,7 +7,7 @@ We are excited that you would like to contribute to open source projects like we
 ## Pull Request Guidelines
 Dont's:
 1. DO NOT submit PR against master branch.
-2. DO NOT check int `build` folder in commits.
+2. DO NOT check into `build` folder in commits.
 
 Do's:
 1. Checkout a new branch from a relevant branch for development.
