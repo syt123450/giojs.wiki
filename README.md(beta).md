@@ -1,5 +1,5 @@
 # Gio.js
-**Gio.js** is an open source library for data visualization library based on a 3D globe. This library is inspired by [original project](). What makes Gio.js different is that it is fully customizable and developer friendly.
+**Gio.js** is an open source library for data visualization library based on a 3D globe. This library is inspired by the [Arm Trade original project](http://armsglobe.chromeexperiments.com/). What makes Gio.js different is that it is fully customizable and developer friendly.
 
 <!-- [START badges] -->
 [![Latest NPM release][npm-badge]][npm-badge-url]
