@@ -1,11 +1,16 @@
-# Gio.js
-**Gio.js** is an open source library for data visualization library based on a 3D globe. This library is inspired by the [Arm Trade original project](http://armsglobe.chromeexperiments.com/). What makes Gio.js different is that it is fully customizable and developer friendly.
+<p align="center"><a href="https://vuejs.org" target="_blank"><img width="100" src="https://vuejs.org/images/logo.png" alt="Vue logo"></a></p>
 
-<!-- [START badges] -->
-[![Latest NPM release][npm-badge]][npm-badge-url]
-[![License][license-badge]][license-badge-url]
-[![Dependencies][dependencies-badge]][dependencies-badge-url]
-<!-- [END badges] -->
+<h2 align="center">Gio.js</h2>
+
+<p align="center">
+  <a href=""><img src="https://img.shields.io/badge/npm-v0.0.5-orange.svg" alt="npm badge"></a>
+  <a href=""><img src="https://img.shields.io/badge/license-MIT-brightgreen.svg" alt="license badge"></a>
+  <a href=""><img src="https://img.shields.io/badge/dependencies-Three.js-brightgreen.svg" alt="dependencies badge"></a>
+</p>
+
+**Gio.js** is an open source library for data visualization library based on a 3D globe. This library is inspired by the [Arms Trade Visualization](http://armsglobe.chromeexperiments.com/) project developed Michael Chang and presented during Google Ideas INFO 2012. What makes Gio.js different is that it is fully customizable for user and friendly to future developers.
+
+
 
 <!-- [START screenshot] -->
 Screenshot goes here:
