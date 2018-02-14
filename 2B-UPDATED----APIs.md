@@ -12,4 +12,6 @@ The configure parameter is like:
         }
     }
 ```
-4. 
+4. APIs
+resource.loading -> resource.loadingIconUrl
+5.
