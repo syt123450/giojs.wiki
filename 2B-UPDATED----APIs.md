@@ -14,4 +14,4 @@ The configure parameter is like:
 ```
 4. APIs
 resource.loading -> resource.loadingIconUrl
-5.
+5. In Developer guide, delete "Node.js (version) needed"
