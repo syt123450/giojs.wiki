@@ -19,6 +19,14 @@ Webpage Feature Keyword
 
 [![Coverage Status](https://coveralls.io/repos/github/syt123450/Gio.js/badge.svg?branch=master)](https://coveralls.io/github/syt123450/Gio.js?branch=master)
 
+travis:
+
+https://travis-ci.org/syt123450/Gio.js
+
+coveralls:
+
+https://coveralls.io/github/syt123450/Gio.js
+
 ---
 ### jsfiddle
 https://jsfiddle.net/0054mLpb/
