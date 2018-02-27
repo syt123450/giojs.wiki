@@ -36,7 +36,7 @@ Status gadget for Three.js
 
 ### Surface
 
- - The surface including [Country](#country) and [Ocean](#ocean). The default color scheme is `0xffffff`. The color scheme can be set through [configure()](#configure-api) as shown in the example below:
+The surface including [Country](#country) and [Ocean](#ocean). The default color scheme is `0xffffff`. The color scheme can be set through [configure()](#configure-api) as shown in the example below:
 
 ```
 controller.configure({
